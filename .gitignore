@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Data artifacts
+outputs/*
+!outputs/.gitkeep
+
+# Local raw data
+# Keep filenames private if needed
